@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-28T17:49:17.460394Z",
+  "updated_at": "2026-11-29T03:14:45.554235Z",
   "projects": [
     {
       "name": "elementalsouls/Claude-BugHunter",
-      "daily_gain": 1372
+      "daily_gain": 1367
     },
     {
       "name": "obra/superpowers",
-      "daily_gain": 809
+      "daily_gain": 819
     },
     {
       "name": "HKUDS/CLI-Anything",
@@ -15,11 +15,11 @@
     },
     {
       "name": "jingyaogong/minimind",
-      "daily_gain": 391
+      "daily_gain": 395
     },
     {
       "name": "cursor/plugins",
-      "daily_gain": 214
+      "daily_gain": 215
     },
     {
       "name": "firecrawl/firecrawl",
@@ -27,19 +27,19 @@
     },
     {
       "name": "nginx/nginx",
-      "daily_gain": 131
+      "daily_gain": 135
     },
     {
       "name": "openvinotoolkit/openvino",
-      "daily_gain": 111
+      "daily_gain": 113
     },
     {
       "name": "cathrynlavery/diagram-design",
-      "daily_gain": 499
+      "daily_gain": 495
     },
     {
       "name": "mvanhorn/last30days-skill",
-      "daily_gain": 519
+      "daily_gain": 513
     },
     {
       "name": "google-labs-code/stitch-skills",
@@ -47,23 +47,23 @@
     },
     {
       "name": "mjmirza/app-store-compliance",
-      "daily_gain": 907
+      "daily_gain": 908
     },
     {
       "name": "Tracer-Cloud/opensre",
-      "daily_gain": 270
+      "daily_gain": 272
     },
     {
       "name": "toeverything/AFFiNE",
-      "daily_gain": 495
+      "daily_gain": 498
     },
     {
       "name": "XiaoYouChR/Ghost-Downloader-3",
-      "daily_gain": 664
+      "daily_gain": 654
     },
     {
       "name": "zhouxiaoka/autoclip",
-      "daily_gain": 517
+      "daily_gain": 513
     }
   ]
 }
