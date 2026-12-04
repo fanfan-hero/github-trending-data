@@ -1,69 +1,45 @@
 {
-  "updated_at": "2026-12-04T11:14:44.126554Z",
+  "updated_at": "2026-12-04T18:24:38.910308Z",
   "projects": [
     {
-      "name": "elementalsouls/Claude-BugHunter",
-      "daily_gain": 1422
+      "name": "mattpocock/skills",
+      "daily_gain": 743
     },
     {
-      "name": "obra/superpowers",
-      "daily_gain": 904
+      "name": "bitcoin/bitcoin",
+      "daily_gain": 47
     },
     {
-      "name": "HKUDS/CLI-Anything",
-      "daily_gain": 585
+      "name": "thesysdev/openui",
+      "daily_gain": 222
     },
     {
-      "name": "jingyaogong/minimind",
-      "daily_gain": 513
+      "name": "andrewyng/openworker",
+      "daily_gain": 291
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "daily_gain": 58
+    },
+    {
+      "name": "ravindu644/Droidspaces-OSS",
+      "daily_gain": 134
+    },
+    {
+      "name": "Infisical/infisical",
+      "daily_gain": 102
     },
     {
       "name": "cursor/plugins",
-      "daily_gain": 290
+      "daily_gain": 279
     },
     {
-      "name": "firecrawl/firecrawl",
-      "daily_gain": 966
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "daily_gain": 156
     },
     {
-      "name": "nginx/nginx",
-      "daily_gain": 119
-    },
-    {
-      "name": "openvinotoolkit/openvino",
-      "daily_gain": 126
-    },
-    {
-      "name": "cathrynlavery/diagram-design",
-      "daily_gain": 759
-    },
-    {
-      "name": "mvanhorn/last30days-skill",
-      "daily_gain": 689
-    },
-    {
-      "name": "google-labs-code/stitch-skills",
-      "daily_gain": 490
-    },
-    {
-      "name": "mjmirza/app-store-compliance",
-      "daily_gain": 402
-    },
-    {
-      "name": "Tracer-Cloud/opensre",
-      "daily_gain": 365
-    },
-    {
-      "name": "toeverything/AFFiNE",
-      "daily_gain": 446
-    },
-    {
-      "name": "XiaoYouChR/Ghost-Downloader-3",
-      "daily_gain": 833
-    },
-    {
-      "name": "zhouxiaoka/autoclip",
-      "daily_gain": 694
+      "name": "TauricResearch/TradingAgents",
+      "daily_gain": 212
     }
   ]
 }
