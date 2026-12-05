@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T12:34:44.865955Z",
+  "updated_at": "2026-12-05T18:25:41.705859Z",
   "projects": [
     {
       "name": "Infisical/infisical",
@@ -43,7 +43,7 @@
     },
     {
       "name": "figma/mcp-server-guide",
-      "daily_gain": 7
+      "daily_gain": 36
     },
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
@@ -51,7 +51,7 @@
     },
     {
       "name": "VoltAgent/awesome-design-md",
-      "daily_gain": 687
+      "daily_gain": 1682
     },
     {
       "name": "ArnasDon/wacrm",
