@@ -1,49 +1,61 @@
 {
-  "updated_at": "2026-12-05T03:48:21.136375Z",
+  "updated_at": "2026-12-05T12:34:44.865955Z",
   "projects": [
     {
+      "name": "Infisical/infisical",
+      "daily_gain": 513
+    },
+    {
+      "name": "jundot/omlx",
+      "daily_gain": 75
+    },
+    {
+      "name": "unslothai/unsloth",
+      "daily_gain": 175
+    },
+    {
       "name": "mattpocock/skills",
-      "daily_gain": 694
+      "daily_gain": 1117
     },
     {
       "name": "bitcoin/bitcoin",
-      "daily_gain": 49
+      "daily_gain": 309
     },
     {
-      "name": "thesysdev/openui",
-      "daily_gain": 231
+      "name": "Niko1221/Strata",
+      "daily_gain": 787
     },
     {
-      "name": "andrewyng/openworker",
-      "daily_gain": 297
-    },
-    {
-      "name": "Universidade-Livre/ciencia-da-computacao",
-      "daily_gain": 59
-    },
-    {
-      "name": "ravindu644/Droidspaces-OSS",
-      "daily_gain": 135
-    },
-    {
-      "name": "BitterSecurity/Decepticon",
-      "daily_gain": 28
-    },
-    {
-      "name": "Infisical/infisical",
-      "daily_gain": 66
+      "name": "ggml-org/llama.cpp",
+      "daily_gain": 169
     },
     {
       "name": "cursor/plugins",
-      "daily_gain": 279
+      "daily_gain": 276
+    },
+    {
+      "name": "thesysdev/openui",
+      "daily_gain": 969
+    },
+    {
+      "name": "Alishahryar1/free-claude-code",
+      "daily_gain": 388
+    },
+    {
+      "name": "figma/mcp-server-guide",
+      "daily_gain": 7
     },
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
-      "daily_gain": 158
+      "daily_gain": 346
     },
     {
-      "name": "TauricResearch/TradingAgents",
-      "daily_gain": 215
+      "name": "VoltAgent/awesome-design-md",
+      "daily_gain": 687
+    },
+    {
+      "name": "ArnasDon/wacrm",
+      "daily_gain": 156
     }
   ]
 }
