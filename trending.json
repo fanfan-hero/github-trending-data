@@ -1,33 +1,37 @@
 {
-  "updated_at": "2026-12-04T18:24:38.910308Z",
+  "updated_at": "2026-12-05T03:48:21.136375Z",
   "projects": [
     {
       "name": "mattpocock/skills",
-      "daily_gain": 743
+      "daily_gain": 694
     },
     {
       "name": "bitcoin/bitcoin",
-      "daily_gain": 47
+      "daily_gain": 49
     },
     {
       "name": "thesysdev/openui",
-      "daily_gain": 222
+      "daily_gain": 231
     },
     {
       "name": "andrewyng/openworker",
-      "daily_gain": 291
+      "daily_gain": 297
     },
     {
       "name": "Universidade-Livre/ciencia-da-computacao",
-      "daily_gain": 58
+      "daily_gain": 59
     },
     {
       "name": "ravindu644/Droidspaces-OSS",
-      "daily_gain": 134
+      "daily_gain": 135
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "daily_gain": 28
     },
     {
       "name": "Infisical/infisical",
-      "daily_gain": 102
+      "daily_gain": 66
     },
     {
       "name": "cursor/plugins",
@@ -35,11 +39,11 @@
     },
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
-      "daily_gain": 156
+      "daily_gain": 158
     },
     {
       "name": "TauricResearch/TradingAgents",
-      "daily_gain": 212
+      "daily_gain": 215
     }
   ]
 }
