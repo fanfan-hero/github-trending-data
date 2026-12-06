@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T12:35:21.094321Z",
+  "updated_at": "2026-12-06T18:17:40.227264Z",
   "projects": [
     {
       "name": "Niko1221/Strata",
@@ -11,7 +11,7 @@
     },
     {
       "name": "andrewyng/openworker",
-      "daily_gain": 423
+      "daily_gain": 498
     },
     {
       "name": "jundot/omlx",
@@ -27,7 +27,7 @@
     },
     {
       "name": "debpalash/VoiceStudio",
-      "daily_gain": 756
+      "daily_gain": 736
     },
     {
       "name": "RinDig/icm-architect",
@@ -44,6 +44,10 @@
     {
       "name": "ArnasDon/wacrm",
       "daily_gain": 357
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "daily_gain": 73
     }
   ]
 }
