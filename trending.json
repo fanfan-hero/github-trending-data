@@ -1,61 +1,49 @@
 {
-  "updated_at": "2026-12-06T03:27:41.510678Z",
+  "updated_at": "2026-12-06T12:35:21.094321Z",
   "projects": [
     {
-      "name": "Infisical/infisical",
-      "daily_gain": 499
-    },
-    {
-      "name": "jundot/omlx",
-      "daily_gain": 81
-    },
-    {
-      "name": "unslothai/unsloth",
-      "daily_gain": 181
-    },
-    {
-      "name": "mattpocock/skills",
-      "daily_gain": 1125
+      "name": "Niko1221/Strata",
+      "daily_gain": 1171
     },
     {
       "name": "bitcoin/bitcoin",
+      "daily_gain": 276
+    },
+    {
+      "name": "andrewyng/openworker",
+      "daily_gain": 423
+    },
+    {
+      "name": "jundot/omlx",
       "daily_gain": 307
     },
     {
-      "name": "Niko1221/Strata",
-      "daily_gain": 804
-    },
-    {
-      "name": "ggml-org/llama.cpp",
-      "daily_gain": 173
-    },
-    {
-      "name": "cursor/plugins",
-      "daily_gain": 274
-    },
-    {
-      "name": "thesysdev/openui",
-      "daily_gain": 964
-    },
-    {
-      "name": "Alishahryar1/free-claude-code",
-      "daily_gain": 397
-    },
-    {
-      "name": "figma/mcp-server-guide",
-      "daily_gain": 14
+      "name": "Infisical/infisical",
+      "daily_gain": 702
     },
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
-      "daily_gain": 345
+      "daily_gain": 405
     },
     {
-      "name": "VoltAgent/awesome-design-md",
-      "daily_gain": 1600
+      "name": "debpalash/VoiceStudio",
+      "daily_gain": 756
+    },
+    {
+      "name": "RinDig/icm-architect",
+      "daily_gain": 2810
+    },
+    {
+      "name": "unslothai/unsloth",
+      "daily_gain": 476
+    },
+    {
+      "name": "thesysdev/openui",
+      "daily_gain": 1055
     },
     {
       "name": "ArnasDon/wacrm",
-      "daily_gain": 167
+      "daily_gain": 357
     }
   ]
 }
