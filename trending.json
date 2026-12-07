@@ -1,53 +1,69 @@
 {
-  "updated_at": "2026-12-07T03:47:16.010842Z",
+  "updated_at": "2026-12-07T14:11:12.988938Z",
   "projects": [
     {
+      "name": "RinDig/icm-architect",
+      "daily_gain": 1292
+    },
+    {
       "name": "Niko1221/Strata",
-      "daily_gain": 1170
+      "daily_gain": 2847
     },
     {
       "name": "bitcoin/bitcoin",
-      "daily_gain": 276
+      "daily_gain": 573
     },
     {
-      "name": "andrewyng/openworker",
-      "daily_gain": 427
+      "name": "thesysdev/openui",
+      "daily_gain": 1306
     },
     {
-      "name": "jundot/omlx",
-      "daily_gain": 306
+      "name": "Infisical/infisical",
+      "daily_gain": 582
     },
     {
       "name": "jesdga95/basalt",
       "daily_gain": 304
     },
     {
-      "name": "Infisical/infisical",
-      "daily_gain": 702
-    },
-    {
-      "name": "ChromeDevTools/chrome-devtools-mcp",
-      "daily_gain": 405
-    },
-    {
-      "name": "RinDig/icm-architect",
-      "daily_gain": 2723
+      "name": "magnitudedev/magnitude",
+      "daily_gain": 1026
     },
     {
       "name": "unslothai/unsloth",
-      "daily_gain": 476
+      "daily_gain": 483
     },
     {
-      "name": "thesysdev/openui",
-      "daily_gain": 1056
+      "name": "jundot/omlx",
+      "daily_gain": 305
     },
     {
-      "name": "ArnasDon/wacrm",
-      "daily_gain": 357
+      "name": "lukasz-madon/awesome-remote-job",
+      "daily_gain": 1076
+    },
+    {
+      "name": "flectar/mail",
+      "daily_gain": 268
+    },
+    {
+      "name": "jackwener/OpenCLI",
+      "daily_gain": 138
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "daily_gain": 432
+    },
+    {
+      "name": "avelino/awesome-go",
+      "daily_gain": 210
+    },
+    {
+      "name": "tt-a1i/archify",
+      "daily_gain": 713
     },
     {
       "name": "BitterSecurity/Decepticon",
-      "daily_gain": 73
+      "daily_gain": 751
     }
   ]
 }
