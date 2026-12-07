@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:11:12.988938Z",
+  "updated_at": "2026-12-07T23:19:58.508661Z",
   "projects": [
     {
       "name": "RinDig/icm-architect",
@@ -23,7 +23,7 @@
     },
     {
       "name": "jesdga95/basalt",
-      "daily_gain": 304
+      "daily_gain": 622
     },
     {
       "name": "magnitudedev/magnitude",
@@ -47,7 +47,7 @@
     },
     {
       "name": "jackwener/OpenCLI",
-      "daily_gain": 138
+      "daily_gain": 217
     },
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
