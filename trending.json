@@ -1,69 +1,89 @@
 {
-  "updated_at": "2026-12-08T07:51:34.744157Z",
+  "updated_at": "2026-12-08T14:52:57.226731Z",
   "projects": [
     {
-      "name": "RinDig/icm-architect",
-      "daily_gain": 1293
-    },
-    {
-      "name": "Niko1221/Strata",
-      "daily_gain": 2852
-    },
-    {
-      "name": "bitcoin/bitcoin",
-      "daily_gain": 573
-    },
-    {
-      "name": "thesysdev/openui",
-      "daily_gain": 1306
-    },
-    {
-      "name": "Infisical/infisical",
-      "daily_gain": 582
-    },
-    {
-      "name": "jesdga95/basalt",
-      "daily_gain": 523
-    },
-    {
-      "name": "magnitudedev/magnitude",
-      "daily_gain": 1026
-    },
-    {
-      "name": "unslothai/unsloth",
-      "daily_gain": 483
-    },
-    {
-      "name": "jundot/omlx",
-      "daily_gain": 305
-    },
-    {
-      "name": "lukasz-madon/awesome-remote-job",
-      "daily_gain": 1780
-    },
-    {
-      "name": "flectar/mail",
-      "daily_gain": 270
-    },
-    {
-      "name": "jackwener/OpenCLI",
-      "daily_gain": 124
-    },
-    {
       "name": "ChromeDevTools/chrome-devtools-mcp",
-      "daily_gain": 432
+      "daily_gain": 400
     },
     {
-      "name": "avelino/awesome-go",
+      "name": "helm/helm",
+      "daily_gain": 17
+    },
+    {
+      "name": "RinDig/icm-architect",
+      "daily_gain": 1704
+    },
+    {
+      "name": "ruvnet/ruflo",
+      "daily_gain": 135
+    },
+    {
+      "name": "prettier/prettier",
+      "daily_gain": 17
+    },
+    {
+      "name": "fluxcd/flux2",
+      "daily_gain": 5
+    },
+    {
+      "name": "rohitg00/ai-engineering-from-scratch",
       "daily_gain": 219
     },
     {
-      "name": "tt-a1i/archify",
-      "daily_gain": 712
+      "name": "thesysdev/openui",
+      "daily_gain": 1182
+    },
+    {
+      "name": "elastic/elasticsearch",
+      "daily_gain": 40
+    },
+    {
+      "name": "nodejs/node",
+      "daily_gain": 79
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "daily_gain": 1416
     },
     {
       "name": "BitterSecurity/Decepticon",
-      "daily_gain": 684
+      "daily_gain": 713
+    },
+    {
+      "name": "unslothai/unsloth",
+      "daily_gain": 464
+    },
+    {
+      "name": "rancher/rancher",
+      "daily_gain": 2
+    },
+    {
+      "name": "goharbor/harbor",
+      "daily_gain": 22
+    },
+    {
+      "name": "zeux/meshoptimizer",
+      "daily_gain": 60
+    },
+    {
+      "name": "jesdga95/basalt",
+      "daily_gain": 616
+    },
+    {
+      "name": "prometheus/prometheus",
+      "daily_gain": 42
+    },
+    {
+      "name": "grafana/loki",
+      "daily_gain": 28
+    },
+    {
+      "name": "jackwener/OpenCLI",
+      "daily_gain": 576
+    },
+    {
+      "name": "andrewyng/openworker",
+      "daily_gain": 241
     }
   ]
 }
