@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-07T23:19:58.508661Z",
+  "updated_at": "2026-12-08T07:51:34.744157Z",
   "projects": [
     {
       "name": "RinDig/icm-architect",
-      "daily_gain": 1292
+      "daily_gain": 1293
     },
     {
       "name": "Niko1221/Strata",
-      "daily_gain": 2847
+      "daily_gain": 2852
     },
     {
       "name": "bitcoin/bitcoin",
@@ -23,7 +23,7 @@
     },
     {
       "name": "jesdga95/basalt",
-      "daily_gain": 622
+      "daily_gain": 523
     },
     {
       "name": "magnitudedev/magnitude",
@@ -39,15 +39,15 @@
     },
     {
       "name": "lukasz-madon/awesome-remote-job",
-      "daily_gain": 1076
+      "daily_gain": 1780
     },
     {
       "name": "flectar/mail",
-      "daily_gain": 268
+      "daily_gain": 270
     },
     {
       "name": "jackwener/OpenCLI",
-      "daily_gain": 217
+      "daily_gain": 124
     },
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
@@ -55,15 +55,15 @@
     },
     {
       "name": "avelino/awesome-go",
-      "daily_gain": 210
+      "daily_gain": 219
     },
     {
       "name": "tt-a1i/archify",
-      "daily_gain": 713
+      "daily_gain": 712
     },
     {
       "name": "BitterSecurity/Decepticon",
-      "daily_gain": 751
+      "daily_gain": 684
     }
   ]
 }
