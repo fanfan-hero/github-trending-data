@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:52:57.226731Z",
+  "updated_at": "2026-12-08T21:35:14.007831Z",
   "projects": [
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
@@ -7,7 +7,7 @@
     },
     {
       "name": "helm/helm",
-      "daily_gain": 17
+      "daily_gain": 60
     },
     {
       "name": "RinDig/icm-architect",
@@ -15,7 +15,7 @@
     },
     {
       "name": "ruvnet/ruflo",
-      "daily_gain": 135
+      "daily_gain": 222
     },
     {
       "name": "prettier/prettier",
@@ -23,7 +23,7 @@
     },
     {
       "name": "fluxcd/flux2",
-      "daily_gain": 5
+      "daily_gain": 58
     },
     {
       "name": "rohitg00/ai-engineering-from-scratch",
@@ -35,7 +35,7 @@
     },
     {
       "name": "elastic/elasticsearch",
-      "daily_gain": 40
+      "daily_gain": 71
     },
     {
       "name": "nodejs/node",
@@ -55,7 +55,7 @@
     },
     {
       "name": "rancher/rancher",
-      "daily_gain": 2
+      "daily_gain": 58
     },
     {
       "name": "goharbor/harbor",
@@ -63,7 +63,7 @@
     },
     {
       "name": "zeux/meshoptimizer",
-      "daily_gain": 60
+      "daily_gain": 54
     },
     {
       "name": "jesdga95/basalt",
