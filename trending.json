@@ -1,89 +1,57 @@
 {
-  "updated_at": "2026-12-09T07:06:59.350873Z",
+  "updated_at": "2026-12-09T17:19:37.451133Z",
   "projects": [
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
-      "daily_gain": 398
-    },
-    {
-      "name": "helm/helm",
-      "daily_gain": 23
-    },
-    {
-      "name": "RinDig/icm-architect",
-      "daily_gain": 1709
-    },
-    {
-      "name": "ruvnet/ruflo",
-      "daily_gain": 129
-    },
-    {
-      "name": "prettier/prettier",
-      "daily_gain": 19
-    },
-    {
-      "name": "fluxcd/flux2",
-      "daily_gain": 13
-    },
-    {
-      "name": "rohitg00/ai-engineering-from-scratch",
-      "daily_gain": 219
-    },
-    {
-      "name": "thesysdev/openui",
-      "daily_gain": 1187
-    },
-    {
-      "name": "elastic/elasticsearch",
-      "daily_gain": 18
-    },
-    {
-      "name": "nodejs/node",
-      "daily_gain": 45
+      "daily_gain": 577
     },
     {
       "name": "magnitudedev/magnitude",
-      "daily_gain": 1409
+      "daily_gain": 1585
     },
     {
       "name": "BitterSecurity/Decepticon",
-      "daily_gain": 714
+      "daily_gain": 602
     },
     {
       "name": "unslothai/unsloth",
-      "daily_gain": 465
+      "daily_gain": 344
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "daily_gain": 1563
+    },
+    {
+      "name": "ruvnet/ruflo",
+      "daily_gain": 470
+    },
+    {
+      "name": "mksglu/context-mode",
+      "daily_gain": 175
+    },
+    {
+      "name": "PurpleDoubleD/locally-uncensored",
+      "daily_gain": 463
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "daily_gain": 387
+    },
+    {
+      "name": "ethanplusai/sellbird",
+      "daily_gain": 241
     },
     {
       "name": "rancher/rancher",
-      "daily_gain": 14
+      "daily_gain": 168
     },
     {
-      "name": "goharbor/harbor",
-      "daily_gain": 24
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "daily_gain": 217
     },
     {
-      "name": "zeux/meshoptimizer",
-      "daily_gain": 27
-    },
-    {
-      "name": "jesdga95/basalt",
-      "daily_gain": 618
-    },
-    {
-      "name": "prometheus/prometheus",
-      "daily_gain": 43
-    },
-    {
-      "name": "grafana/loki",
-      "daily_gain": 29
-    },
-    {
-      "name": "jackwener/OpenCLI",
-      "daily_gain": 575
-    },
-    {
-      "name": "andrewyng/openworker",
-      "daily_gain": 247
+      "name": "elastic/elasticsearch",
+      "daily_gain": 196
     }
   ]
 }
