@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-08T21:35:14.007831Z",
+  "updated_at": "2026-12-09T07:06:59.350873Z",
   "projects": [
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
-      "daily_gain": 400
+      "daily_gain": 398
     },
     {
       "name": "helm/helm",
-      "daily_gain": 60
+      "daily_gain": 23
     },
     {
       "name": "RinDig/icm-architect",
-      "daily_gain": 1704
+      "daily_gain": 1709
     },
     {
       "name": "ruvnet/ruflo",
-      "daily_gain": 222
+      "daily_gain": 129
     },
     {
       "name": "prettier/prettier",
-      "daily_gain": 17
+      "daily_gain": 19
     },
     {
       "name": "fluxcd/flux2",
-      "daily_gain": 58
+      "daily_gain": 13
     },
     {
       "name": "rohitg00/ai-engineering-from-scratch",
@@ -31,59 +31,59 @@
     },
     {
       "name": "thesysdev/openui",
-      "daily_gain": 1182
+      "daily_gain": 1187
     },
     {
       "name": "elastic/elasticsearch",
-      "daily_gain": 71
+      "daily_gain": 18
     },
     {
       "name": "nodejs/node",
-      "daily_gain": 79
+      "daily_gain": 45
     },
     {
       "name": "magnitudedev/magnitude",
-      "daily_gain": 1416
+      "daily_gain": 1409
     },
     {
       "name": "BitterSecurity/Decepticon",
-      "daily_gain": 713
+      "daily_gain": 714
     },
     {
       "name": "unslothai/unsloth",
-      "daily_gain": 464
+      "daily_gain": 465
     },
     {
       "name": "rancher/rancher",
-      "daily_gain": 58
+      "daily_gain": 14
     },
     {
       "name": "goharbor/harbor",
-      "daily_gain": 22
+      "daily_gain": 24
     },
     {
       "name": "zeux/meshoptimizer",
-      "daily_gain": 54
+      "daily_gain": 27
     },
     {
       "name": "jesdga95/basalt",
-      "daily_gain": 616
+      "daily_gain": 618
     },
     {
       "name": "prometheus/prometheus",
-      "daily_gain": 42
+      "daily_gain": 43
     },
     {
       "name": "grafana/loki",
-      "daily_gain": 28
+      "daily_gain": 29
     },
     {
       "name": "jackwener/OpenCLI",
-      "daily_gain": 576
+      "daily_gain": 575
     },
     {
       "name": "andrewyng/openworker",
-      "daily_gain": 241
+      "daily_gain": 247
     }
   ]
 }
