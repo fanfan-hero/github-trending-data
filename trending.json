@@ -1,17 +1,13 @@
 {
-  "updated_at": "2026-12-09T17:19:37.451133Z",
+  "updated_at": "2026-12-10T00:22:18.343491Z",
   "projects": [
     {
-      "name": "ChromeDevTools/chrome-devtools-mcp",
-      "daily_gain": 577
-    },
-    {
       "name": "magnitudedev/magnitude",
-      "daily_gain": 1585
+      "daily_gain": 1598
     },
     {
       "name": "BitterSecurity/Decepticon",
-      "daily_gain": 602
+      "daily_gain": 601
     },
     {
       "name": "unslothai/unsloth",
@@ -19,39 +15,39 @@
     },
     {
       "name": "hindsightai/hindsight",
-      "daily_gain": 1563
+      "daily_gain": 1573
     },
     {
       "name": "ruvnet/ruflo",
-      "daily_gain": 470
+      "daily_gain": 465
     },
     {
       "name": "mksglu/context-mode",
-      "daily_gain": 175
+      "daily_gain": 114
     },
     {
       "name": "PurpleDoubleD/locally-uncensored",
-      "daily_gain": 463
+      "daily_gain": 504
     },
     {
       "name": "langbot-app/LangBot",
-      "daily_gain": 387
+      "daily_gain": 265
     },
     {
       "name": "ethanplusai/sellbird",
-      "daily_gain": 241
+      "daily_gain": 264
     },
     {
       "name": "rancher/rancher",
-      "daily_gain": 168
+      "daily_gain": 169
     },
     {
       "name": "XiaomingX/ai-money-maker-handbook",
-      "daily_gain": 217
+      "daily_gain": 232
     },
     {
       "name": "elastic/elasticsearch",
-      "daily_gain": 196
+      "daily_gain": 202
     }
   ]
 }
