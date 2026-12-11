@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10T18:54:06.178819Z",
+  "updated_at": "2026-12-11T02:54:24.560891Z",
   "projects": [
     {
       "name": "langbot-app/LangBot",
-      "daily_gain": 845
+      "daily_gain": 832
     },
     {
       "name": "magnitudedev/magnitude",
-      "daily_gain": 1750
+      "daily_gain": 1741
     },
     {
       "name": "mksglu/context-mode",
@@ -15,39 +15,39 @@
     },
     {
       "name": "forcedotcom/sf-skills",
-      "daily_gain": 4
+      "daily_gain": 6
     },
     {
       "name": "NousResearch/hermes-agent",
-      "daily_gain": 376
+      "daily_gain": 384
     },
     {
       "name": "hindsightai/hindsight",
-      "daily_gain": 2236
+      "daily_gain": 2235
     },
     {
       "name": "XiaomingX/ai-money-maker-handbook",
-      "daily_gain": 1193
+      "daily_gain": 1184
     },
     {
       "name": "zed-industries/gpui",
-      "daily_gain": 918
+      "daily_gain": 948
     },
     {
       "name": "koala73/worldmonitor",
-      "daily_gain": 357
+      "daily_gain": 239
     },
     {
       "name": "MiniMax-AI/minimax-code",
-      "daily_gain": 200
+      "daily_gain": 201
     },
     {
       "name": "elastic/elasticsearch",
-      "daily_gain": 233
+      "daily_gain": 238
     },
     {
       "name": "PurpleDoubleD/locally-uncensored",
-      "daily_gain": 1094
+      "daily_gain": 1102
     }
   ]
 }
