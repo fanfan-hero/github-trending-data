@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-11T20:05:04.596857Z",
+  "updated_at": "2026-12-12T02:53:33.933328Z",
   "projects": [
     {
       "name": "mksglu/context-mode",
-      "daily_gain": 469
+      "daily_gain": 468
     },
     {
       "name": "cloudflare/security-audit-skill",
-      "daily_gain": 453
+      "daily_gain": 462
     },
     {
       "name": "langbot-app/LangBot",
-      "daily_gain": 1555
+      "daily_gain": 1556
     },
     {
       "name": "koala73/worldmonitor",
-      "daily_gain": 673
+      "daily_gain": 675
     },
     {
       "name": "KKKKhazix/khazix-skills",
-      "daily_gain": 175
+      "daily_gain": 178
     },
     {
       "name": "hindsightai/hindsight",
-      "daily_gain": 1288
+      "daily_gain": 1279
     },
     {
       "name": "forcedotcom/sf-skills",
@@ -39,15 +39,15 @@
     },
     {
       "name": "DietrichGebert/ponytail",
-      "daily_gain": 645
+      "daily_gain": 643
     },
     {
       "name": "weave-os/router",
-      "daily_gain": 93
+      "daily_gain": 33
     },
     {
       "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "daily_gain": 47
+      "daily_gain": 17
     },
     {
       "name": "XiaomingX/ai-money-maker-handbook",
@@ -55,11 +55,11 @@
     },
     {
       "name": "zed-industries/gpui",
-      "daily_gain": 1078
+      "daily_gain": 1080
     },
     {
       "name": "xtool-org/xtool",
-      "daily_gain": 531
+      "daily_gain": 530
     }
   ]
 }
