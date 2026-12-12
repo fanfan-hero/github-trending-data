@@ -1,65 +1,53 @@
 {
-  "updated_at": "2026-12-12T02:53:33.933328Z",
+  "updated_at": "2026-12-12T11:57:55.510650Z",
   "projects": [
     {
       "name": "mksglu/context-mode",
-      "daily_gain": 468
-    },
-    {
-      "name": "cloudflare/security-audit-skill",
-      "daily_gain": 462
-    },
-    {
-      "name": "langbot-app/LangBot",
-      "daily_gain": 1556
-    },
-    {
-      "name": "koala73/worldmonitor",
-      "daily_gain": 675
-    },
-    {
-      "name": "KKKKhazix/khazix-skills",
-      "daily_gain": 178
-    },
-    {
-      "name": "hindsightai/hindsight",
-      "daily_gain": 1279
-    },
-    {
-      "name": "forcedotcom/sf-skills",
-      "daily_gain": 213
-    },
-    {
-      "name": "MiniMax-AI/minimax-code",
-      "daily_gain": 413
-    },
-    {
-      "name": "MervinPraison/PraisonAI",
-      "daily_gain": 24
-    },
-    {
-      "name": "DietrichGebert/ponytail",
-      "daily_gain": 643
-    },
-    {
-      "name": "weave-os/router",
-      "daily_gain": 33
-    },
-    {
-      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "daily_gain": 17
-    },
-    {
-      "name": "XiaomingX/ai-money-maker-handbook",
-      "daily_gain": 1312
+      "daily_gain": 1273
     },
     {
       "name": "zed-industries/gpui",
-      "daily_gain": 1080
+      "daily_gain": 648
     },
     {
-      "name": "xtool-org/xtool",
-      "daily_gain": 530
+      "name": "langbot-app/LangBot",
+      "daily_gain": 926
+    },
+    {
+      "name": "BaaRai/ARTEX",
+      "daily_gain": 1501
+    },
+    {
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "daily_gain": 108
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "daily_gain": 1418
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "daily_gain": 608
+    },
+    {
+      "name": "CopilotKit/OpenBot",
+      "daily_gain": 223
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "daily_gain": 336
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "daily_gain": 1110
+    },
+    {
+      "name": "weave-os/router",
+      "daily_gain": 293
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "daily_gain": 1638
     }
   ]
 }
