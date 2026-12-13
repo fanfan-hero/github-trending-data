@@ -1,53 +1,53 @@
 {
-  "updated_at": "2026-12-13T09:45:30.764386Z",
+  "updated_at": "2026-12-13T18:25:12.954228Z",
   "projects": [
     {
       "name": "mksglu/context-mode",
-      "daily_gain": 1274
-    },
-    {
-      "name": "zed-industries/gpui",
-      "daily_gain": 649
-    },
-    {
-      "name": "langbot-app/LangBot",
-      "daily_gain": 927
-    },
-    {
-      "name": "BaaRai/ARTEX",
-      "daily_gain": 1090
-    },
-    {
-      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "daily_gain": 108
-    },
-    {
-      "name": "cloudflare/security-audit-skill",
-      "daily_gain": 1416
-    },
-    {
-      "name": "koala73/worldmonitor",
-      "daily_gain": 607
-    },
-    {
-      "name": "CopilotKit/OpenBot",
-      "daily_gain": 229
-    },
-    {
-      "name": "NousResearch/hermes-agent",
-      "daily_gain": 342
+      "daily_gain": 1067
     },
     {
       "name": "DietrichGebert/ponytail",
-      "daily_gain": 1109
+      "daily_gain": 1323
     },
     {
-      "name": "weave-os/router",
-      "daily_gain": 293
+      "name": "cloudflare/security-audit-skill",
+      "daily_gain": 835
     },
     {
       "name": "twobirdsfly/Hentai-Park",
-      "daily_gain": 1618
+      "daily_gain": 1651
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "daily_gain": 606
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "daily_gain": 78
+    },
+    {
+      "name": "AlexsJones/llmfit",
+      "daily_gain": 193
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "daily_gain": 579
+    },
+    {
+      "name": "shiyu-coder/Kronos",
+      "daily_gain": 65
+    },
+    {
+      "name": "MervinPraison/PraisonAI",
+      "daily_gain": 27
+    },
+    {
+      "name": "antoniaci/blackbird",
+      "daily_gain": 61
+    },
+    {
+      "name": "abhinavxd/libredesk",
+      "daily_gain": 247
     }
   ]
 }
