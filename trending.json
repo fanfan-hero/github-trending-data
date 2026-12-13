@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-12T18:53:59.451576Z",
+  "updated_at": "2026-12-13T01:35:47.811727Z",
   "projects": [
     {
       "name": "mksglu/context-mode",
-      "daily_gain": 1273
+      "daily_gain": 1274
     },
     {
       "name": "zed-industries/gpui",
-      "daily_gain": 648
+      "daily_gain": 649
     },
     {
       "name": "langbot-app/LangBot",
-      "daily_gain": 926
+      "daily_gain": 927
     },
     {
       "name": "BaaRai/ARTEX",
-      "daily_gain": 1068
+      "daily_gain": 1090
     },
     {
       "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
@@ -23,23 +23,23 @@
     },
     {
       "name": "cloudflare/security-audit-skill",
-      "daily_gain": 1418
+      "daily_gain": 1416
     },
     {
       "name": "koala73/worldmonitor",
-      "daily_gain": 608
+      "daily_gain": 607
     },
     {
       "name": "CopilotKit/OpenBot",
-      "daily_gain": 223
+      "daily_gain": 229
     },
     {
       "name": "NousResearch/hermes-agent",
-      "daily_gain": 336
+      "daily_gain": 342
     },
     {
       "name": "DietrichGebert/ponytail",
-      "daily_gain": 1110
+      "daily_gain": 1109
     },
     {
       "name": "weave-os/router",
@@ -47,7 +47,7 @@
     },
     {
       "name": "twobirdsfly/Hentai-Park",
-      "daily_gain": 1638
+      "daily_gain": 1618
     }
   ]
 }
