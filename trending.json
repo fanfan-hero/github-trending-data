@@ -1,57 +1,49 @@
 {
-  "updated_at": "2026-12-15T07:05:40.874808Z",
+  "updated_at": "2026-12-15T16:12:29.367978Z",
   "projects": [
     {
+      "name": "BitterSecurity/Decepticon",
+      "daily_gain": 1689
+    },
+    {
       "name": "heygen-com/hyperframes",
-      "daily_gain": 1514
-    },
-    {
-      "name": "mksglu/context-mode",
-      "daily_gain": 1527
-    },
-    {
-      "name": "abhinavxd/libredesk",
-      "daily_gain": 768
-    },
-    {
-      "name": "horizon-rust/horizon",
-      "daily_gain": 85
-    },
-    {
-      "name": "openai/skills",
-      "daily_gain": 95
-    },
-    {
-      "name": "Alishahryar1/free-claude-code",
-      "daily_gain": 496
-    },
-    {
-      "name": "twobirdsfly/Hentai-Park",
-      "daily_gain": 3377
-    },
-    {
-      "name": "AlexsJones/llmfit",
-      "daily_gain": 547
-    },
-    {
-      "name": "KeygraphHQ/shannon",
-      "daily_gain": 673
+      "daily_gain": 3188
     },
     {
       "name": "NousResearch/hermes-agent",
       "daily_gain": 671
     },
     {
-      "name": "qbittorrent/qBittorrent",
-      "daily_gain": 45
+      "name": "horizon-rust/horizon",
+      "daily_gain": 1215
     },
     {
-      "name": "openai/openai-cookbook",
-      "daily_gain": 61
+      "name": "twobirdsfly/Hentai-Park",
+      "daily_gain": 2655
     },
     {
-      "name": "Genymobile/scrcpy",
-      "daily_gain": 174
+      "name": "obra/superpowers",
+      "daily_gain": 589
+    },
+    {
+      "name": "mksglu/context-mode",
+      "daily_gain": 970
+    },
+    {
+      "name": "shiyu-coder/Kronos",
+      "daily_gain": 109
+    },
+    {
+      "name": "mattpocock/skills",
+      "daily_gain": 904
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "daily_gain": 616
+    },
+    {
+      "name": "openai/plugins",
+      "daily_gain": 62
     }
   ]
 }
