@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:12:29.367978Z",
+  "updated_at": "2026-12-15T23:47:00.646223Z",
   "projects": [
     {
       "name": "BitterSecurity/Decepticon",
@@ -35,7 +35,7 @@
     },
     {
       "name": "mattpocock/skills",
-      "daily_gain": 904
+      "daily_gain": 1126
     },
     {
       "name": "danieldaeschle/rusty-teams",
@@ -43,7 +43,7 @@
     },
     {
       "name": "openai/plugins",
-      "daily_gain": 62
+      "daily_gain": 232
     }
   ]
 }
