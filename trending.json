@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:50:28.806104Z",
+  "updated_at": "2026-12-16T19:39:31.841852Z",
   "projects": [
     {
       "name": "openai/plugins",
@@ -15,7 +15,7 @@
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
-      "daily_gain": 160
+      "daily_gain": 899
     },
     {
       "name": "mattpocock/skills",
@@ -47,7 +47,7 @@
     },
     {
       "name": "gofiber/fiber",
-      "daily_gain": 27
+      "daily_gain": 124
     }
   ]
 }
