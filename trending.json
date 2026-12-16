@@ -1,49 +1,49 @@
 {
-  "updated_at": "2026-12-15T23:47:00.646223Z",
+  "updated_at": "2026-12-16T04:32:51.900118Z",
   "projects": [
     {
       "name": "BitterSecurity/Decepticon",
-      "daily_gain": 1689
+      "daily_gain": 1685
     },
     {
       "name": "heygen-com/hyperframes",
-      "daily_gain": 3188
+      "daily_gain": 3193
     },
     {
       "name": "NousResearch/hermes-agent",
-      "daily_gain": 671
+      "daily_gain": 672
     },
     {
       "name": "horizon-rust/horizon",
-      "daily_gain": 1215
+      "daily_gain": 1216
     },
     {
       "name": "twobirdsfly/Hentai-Park",
-      "daily_gain": 2655
+      "daily_gain": 2654
     },
     {
       "name": "obra/superpowers",
-      "daily_gain": 589
+      "daily_gain": 588
     },
     {
       "name": "mksglu/context-mode",
-      "daily_gain": 970
+      "daily_gain": 968
     },
     {
       "name": "shiyu-coder/Kronos",
-      "daily_gain": 109
+      "daily_gain": 76
     },
     {
       "name": "mattpocock/skills",
-      "daily_gain": 1126
+      "daily_gain": 953
     },
     {
       "name": "danieldaeschle/rusty-teams",
-      "daily_gain": 616
+      "daily_gain": 621
     },
     {
       "name": "openai/plugins",
-      "daily_gain": 232
+      "daily_gain": 106
     }
   ]
 }
