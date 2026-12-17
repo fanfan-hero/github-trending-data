@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-16T19:39:31.841852Z",
+  "updated_at": "2026-12-17T02:47:04.597146Z",
   "projects": [
     {
       "name": "openai/plugins",
-      "daily_gain": 621
+      "daily_gain": 620
     },
     {
       "name": "danieldaeschle/rusty-teams",
-      "daily_gain": 830
+      "daily_gain": 825
     },
     {
       "name": "heygen-com/hyperframes",
-      "daily_gain": 2126
+      "daily_gain": 2118
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
-      "daily_gain": 899
+      "daily_gain": 753
     },
     {
       "name": "mattpocock/skills",
@@ -23,11 +23,11 @@
     },
     {
       "name": "BitterSecurity/Decepticon",
-      "daily_gain": 2615
+      "daily_gain": 2614
     },
     {
       "name": "Zaneris/passenger",
-      "daily_gain": 521
+      "daily_gain": 523
     },
     {
       "name": "horizon-rust/horizon",
@@ -35,7 +35,7 @@
     },
     {
       "name": "jamwithai/production-agentic-rag-course",
-      "daily_gain": 170
+      "daily_gain": 173
     },
     {
       "name": "vllm-project/vllm-ascend",
@@ -43,11 +43,11 @@
     },
     {
       "name": "aquasecurity/trivy",
-      "daily_gain": 77
+      "daily_gain": 48
     },
     {
       "name": "gofiber/fiber",
-      "daily_gain": 124
+      "daily_gain": 33
     }
   ]
 }
