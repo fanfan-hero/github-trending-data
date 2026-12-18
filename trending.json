@@ -1,49 +1,49 @@
 {
-  "updated_at": "2026-12-17T16:05:15.619695Z",
+  "updated_at": "2026-12-18T01:44:36.378845Z",
   "projects": [
     {
       "name": "openai/plugins",
-      "daily_gain": 1238
+      "daily_gain": 1248
     },
     {
       "name": "mattpocock/skills",
-      "daily_gain": 1341
+      "daily_gain": 1347
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
-      "daily_gain": 1270
+      "daily_gain": 1265
     },
     {
       "name": "google-gemini/gemini-skills",
-      "daily_gain": 242
+      "daily_gain": 265
     },
     {
       "name": "danieldaeschle/rusty-teams",
-      "daily_gain": 669
+      "daily_gain": 670
     },
     {
       "name": "gofiber/fiber",
-      "daily_gain": 388
+      "daily_gain": 385
     },
     {
       "name": "commaai/openpilot",
-      "daily_gain": 264
+      "daily_gain": 218
     },
     {
       "name": "aquasecurity/trivy",
-      "daily_gain": 366
+      "daily_gain": 369
     },
     {
       "name": "Zaneris/passenger",
-      "daily_gain": 388
+      "daily_gain": 386
     },
     {
       "name": "BitterSecurity/Decepticon",
-      "daily_gain": 1432
+      "daily_gain": 1419
     },
     {
       "name": "obra/superpowers",
-      "daily_gain": 576
+      "daily_gain": 571
     }
   ]
 }
