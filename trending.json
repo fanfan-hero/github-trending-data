@@ -1,57 +1,57 @@
 {
-  "updated_at": "2026-12-18T15:57:20.007949Z",
+  "updated_at": "2026-12-19T01:39:37.924681Z",
   "projects": [
     {
       "name": "mattpocock/skills",
-      "daily_gain": 1242
+      "daily_gain": 1243
     },
     {
       "name": "Leonxlnx/cinetic",
-      "daily_gain": 768
+      "daily_gain": 677
     },
     {
       "name": "openai/plugins",
-      "daily_gain": 1117
+      "daily_gain": 1136
     },
     {
       "name": "php/php-src",
-      "daily_gain": 17
+      "daily_gain": 24
     },
     {
       "name": "google-gemini/gemini-skills",
-      "daily_gain": 711
+      "daily_gain": 718
     },
     {
       "name": "commaai/openpilot",
-      "daily_gain": 715
+      "daily_gain": 719
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
-      "daily_gain": 1179
+      "daily_gain": 1184
     },
     {
       "name": "obra/superpowers",
-      "daily_gain": 715
+      "daily_gain": 712
     },
     {
       "name": "unitycatalog/unitycatalog",
-      "daily_gain": 137
+      "daily_gain": 68
     },
     {
       "name": "fastrepl/anarlog",
-      "daily_gain": 16
+      "daily_gain": 24
     },
     {
       "name": "aquasecurity/trivy",
-      "daily_gain": 320
+      "daily_gain": 323
     },
     {
       "name": "vllm-project/vllm-ascend",
-      "daily_gain": 30
+      "daily_gain": 22
     },
     {
       "name": "NVIDIA/physicsnemo",
-      "daily_gain": 37
+      "daily_gain": 38
     }
   ]
 }
