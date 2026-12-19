@@ -1,57 +1,61 @@
 {
-  "updated_at": "2026-12-19T09:37:33.347163Z",
+  "updated_at": "2026-12-19T15:12:09.064224Z",
   "projects": [
     {
-      "name": "mattpocock/skills",
-      "daily_gain": 1243
+      "name": "google/GNM",
+      "daily_gain": 329
     },
     {
       "name": "Leonxlnx/cinetic",
-      "daily_gain": 677
+      "daily_gain": 1319
     },
     {
-      "name": "openai/plugins",
-      "daily_gain": 1136
+      "name": "sickn33/agentic-awesome-skills",
+      "daily_gain": 83
     },
     {
-      "name": "php/php-src",
-      "daily_gain": 24
+      "name": "HiveForensics-AI/knolo-core",
+      "daily_gain": 12
     },
     {
-      "name": "google-gemini/gemini-skills",
-      "daily_gain": 718
+      "name": "mattpocock/skills",
+      "daily_gain": 1170
     },
     {
       "name": "commaai/openpilot",
-      "daily_gain": 719
-    },
-    {
-      "name": "shanraisshan/claude-code-best-practice",
-      "daily_gain": 1184
-    },
-    {
-      "name": "obra/superpowers",
-      "daily_gain": 712
-    },
-    {
-      "name": "unitycatalog/unitycatalog",
-      "daily_gain": 68
+      "daily_gain": 383
     },
     {
       "name": "fastrepl/anarlog",
-      "daily_gain": 24
-    },
-    {
-      "name": "aquasecurity/trivy",
-      "daily_gain": 323
-    },
-    {
-      "name": "vllm-project/vllm-ascend",
-      "daily_gain": 22
+      "daily_gain": 598
     },
     {
       "name": "NVIDIA/physicsnemo",
-      "daily_gain": 38
+      "daily_gain": 305
+    },
+    {
+      "name": "antirez/ds4",
+      "daily_gain": 75
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "daily_gain": 654
+    },
+    {
+      "name": "seemoo-lab/openhaystack",
+      "daily_gain": 245
+    },
+    {
+      "name": "immich-app/immich",
+      "daily_gain": 197
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "daily_gain": 464
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "daily_gain": 62
     }
   ]
 }
