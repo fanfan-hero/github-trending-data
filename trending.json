@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T15:12:09.064224Z",
+  "updated_at": "2026-12-20T01:25:01.191869Z",
   "projects": [
     {
       "name": "google/GNM",
-      "daily_gain": 329
+      "daily_gain": 351
     },
     {
       "name": "Leonxlnx/cinetic",
@@ -11,11 +11,11 @@
     },
     {
       "name": "sickn33/agentic-awesome-skills",
-      "daily_gain": 83
+      "daily_gain": 91
     },
     {
       "name": "HiveForensics-AI/knolo-core",
-      "daily_gain": 12
+      "daily_gain": 21
     },
     {
       "name": "mattpocock/skills",
@@ -23,31 +23,31 @@
     },
     {
       "name": "commaai/openpilot",
-      "daily_gain": 383
+      "daily_gain": 382
     },
     {
       "name": "fastrepl/anarlog",
-      "daily_gain": 598
+      "daily_gain": 595
     },
     {
       "name": "NVIDIA/physicsnemo",
-      "daily_gain": 305
+      "daily_gain": 304
     },
     {
       "name": "antirez/ds4",
-      "daily_gain": 75
+      "daily_gain": 77
     },
     {
       "name": "0x4m4/hexstrike-ai",
-      "daily_gain": 654
+      "daily_gain": 299
     },
     {
       "name": "seemoo-lab/openhaystack",
-      "daily_gain": 245
+      "daily_gain": 128
     },
     {
       "name": "immich-app/immich",
-      "daily_gain": 197
+      "daily_gain": 165
     },
     {
       "name": "google-gemini/gemini-skills",
@@ -55,7 +55,7 @@
     },
     {
       "name": "HKUDS/Vibe-Trading",
-      "daily_gain": 62
+      "daily_gain": 78
     }
   ]
 }
