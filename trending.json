@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-20T09:43:47.474132Z",
+  "updated_at": "2026-12-20T15:26:56.982241Z",
   "projects": [
     {
       "name": "google/GNM",
-      "daily_gain": 351
-    },
-    {
-      "name": "Leonxlnx/cinetic",
-      "daily_gain": 1319
-    },
-    {
-      "name": "sickn33/agentic-awesome-skills",
-      "daily_gain": 91
+      "daily_gain": 1241
     },
     {
       "name": "HiveForensics-AI/knolo-core",
-      "daily_gain": 21
+      "daily_gain": 326
     },
     {
-      "name": "mattpocock/skills",
-      "daily_gain": 1170
+      "name": "Leonxlnx/cinetic",
+      "daily_gain": 1368
     },
     {
-      "name": "commaai/openpilot",
-      "daily_gain": 382
+      "name": "ag-ui-protocol/ag-ui",
+      "daily_gain": 94
     },
     {
-      "name": "fastrepl/anarlog",
-      "daily_gain": 595
-    },
-    {
-      "name": "NVIDIA/physicsnemo",
-      "daily_gain": 304
+      "name": "1jehuang/jcode",
+      "daily_gain": 180
     },
     {
       "name": "antirez/ds4",
-      "daily_gain": 77
+      "daily_gain": 202
     },
     {
-      "name": "0x4m4/hexstrike-ai",
-      "daily_gain": 299
+      "name": "sickn33/agentic-awesome-skills",
+      "daily_gain": 613
     },
     {
-      "name": "seemoo-lab/openhaystack",
-      "daily_gain": 128
+      "name": "google-research/harness2",
+      "daily_gain": 357
+    },
+    {
+      "name": "SnailSploit/Claude-Red",
+      "daily_gain": 191
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "daily_gain": 532
     },
     {
       "name": "immich-app/immich",
-      "daily_gain": 165
+      "daily_gain": 684
     },
     {
-      "name": "google-gemini/gemini-skills",
-      "daily_gain": 464
+      "name": "openhackai/OpenHack",
+      "daily_gain": 512
     },
     {
-      "name": "HKUDS/Vibe-Trading",
-      "daily_gain": 78
+      "name": "ZigZagBoi1/V14.00-v14.23-Research",
+      "daily_gain": 42
+    },
+    {
+      "name": "debpalash/VoiceStudio",
+      "daily_gain": 656
     }
   ]
 }
