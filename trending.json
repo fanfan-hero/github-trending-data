@@ -1,10 +1,6 @@
 {
-  "updated_at": "2026-12-21T11:10:36.806926Z",
+  "updated_at": "2026-12-21T19:29:19.316722Z",
   "projects": [
-    {
-      "name": "sickn33/agentic-awesome-skills",
-      "daily_gain": 752
-    },
     {
       "name": "Leonxlnx/cinetic",
       "daily_gain": 1919
@@ -15,11 +11,11 @@
     },
     {
       "name": "openhackai/OpenHack",
-      "daily_gain": 511
+      "daily_gain": 1189
     },
     {
       "name": "debpalash/VoiceStudio",
-      "daily_gain": 659
+      "daily_gain": 1738
     },
     {
       "name": "fastrepl/anarlog",
@@ -39,11 +35,11 @@
     },
     {
       "name": "affaan-m/ECC",
-      "daily_gain": 630
+      "daily_gain": 605
     },
     {
       "name": "1jehuang/jcode",
-      "daily_gain": 180
+      "daily_gain": 454
     },
     {
       "name": "HuskerMinion/techo5",
@@ -55,7 +51,7 @@
     },
     {
       "name": "deepseek-ai/3FS",
-      "daily_gain": 86
+      "daily_gain": 482
     },
     {
       "name": "ZhuLinsen/daily_stock_analysis",
@@ -63,7 +59,7 @@
     },
     {
       "name": "MengTo/Skills",
-      "daily_gain": 462
+      "daily_gain": 550
     }
   ]
 }
