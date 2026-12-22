@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-22T10:45:16.448523Z",
+  "updated_at": "2026-12-22T17:15:54.245322Z",
   "projects": [
     {
       "name": "NVIDIA/NOCA",
-      "daily_gain": 3282
+      "daily_gain": 2494
     },
     {
       "name": "google/GNM",
-      "daily_gain": 1839
+      "daily_gain": 2300
     },
     {
       "name": "deepseek-ai/3FS",
-      "daily_gain": 396
+      "daily_gain": 568
     },
     {
       "name": "kalil0321/reverse-api-engineer",
-      "daily_gain": 341
+      "daily_gain": 457
     },
     {
       "name": "google/skills",
@@ -23,19 +23,19 @@
     },
     {
       "name": "sickn33/agentic-awesome-skills",
-      "daily_gain": 753
+      "daily_gain": 826
     },
     {
       "name": "HKUDS/Vibe-Trading",
-      "daily_gain": 311
+      "daily_gain": 829
     },
     {
       "name": "NVIDIA/garak",
-      "daily_gain": 678
+      "daily_gain": 1024
     },
     {
       "name": "google-research/harness2",
-      "daily_gain": 941
+      "daily_gain": 516
     },
     {
       "name": "alibaba/open-code-review",
@@ -43,15 +43,15 @@
     },
     {
       "name": "openhackai/OpenHack",
-      "daily_gain": 1134
+      "daily_gain": 1088
     },
     {
       "name": "MengTo/Skills",
-      "daily_gain": 505
+      "daily_gain": 918
     },
     {
       "name": "1jehuang/jcode",
-      "daily_gain": 442
+      "daily_gain": 336
     },
     {
       "name": "twbs/bootstrap",
@@ -63,7 +63,7 @@
     },
     {
       "name": "fastrepl/anarlog",
-      "daily_gain": 793
+      "daily_gain": 803
     },
     {
       "name": "earendil-works/pi",
@@ -79,7 +79,7 @@
     },
     {
       "name": "Leonxlnx/cinetic",
-      "daily_gain": 1926
+      "daily_gain": 1932
     },
     {
       "name": "hacksider/Deep-Live-Cam",
