@@ -1,29 +1,29 @@
 {
-  "updated_at": "2026-12-22T03:30:06.101518Z",
+  "updated_at": "2026-12-22T10:45:16.448523Z",
   "projects": [
     {
-      "name": "sickn33/agentic-awesome-skills",
-      "daily_gain": 753
-    },
-    {
-      "name": "Leonxlnx/cinetic",
-      "daily_gain": 1926
+      "name": "NVIDIA/NOCA",
+      "daily_gain": 3282
     },
     {
       "name": "google/GNM",
       "daily_gain": 1839
     },
     {
-      "name": "openhackai/OpenHack",
-      "daily_gain": 1134
+      "name": "deepseek-ai/3FS",
+      "daily_gain": 396
     },
     {
-      "name": "debpalash/VoiceStudio",
-      "daily_gain": 1640
+      "name": "kalil0321/reverse-api-engineer",
+      "daily_gain": 341
     },
     {
-      "name": "fastrepl/anarlog",
-      "daily_gain": 793
+      "name": "google/skills",
+      "daily_gain": 109
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "daily_gain": 753
     },
     {
       "name": "HKUDS/Vibe-Trading",
@@ -34,36 +34,56 @@
       "daily_gain": 678
     },
     {
-      "name": "scenario-labs/skills",
-      "daily_gain": 115
+      "name": "google-research/harness2",
+      "daily_gain": 941
     },
     {
-      "name": "affaan-m/ECC",
-      "daily_gain": 616
+      "name": "alibaba/open-code-review",
+      "daily_gain": 55
+    },
+    {
+      "name": "openhackai/OpenHack",
+      "daily_gain": 1134
+    },
+    {
+      "name": "MengTo/Skills",
+      "daily_gain": 505
     },
     {
       "name": "1jehuang/jcode",
       "daily_gain": 442
     },
     {
-      "name": "HuskerMinion/techo5",
-      "daily_gain": 159
+      "name": "twbs/bootstrap",
+      "daily_gain": 16
     },
     {
-      "name": "HiveForensics-AI/knolo-core",
-      "daily_gain": 471
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "daily_gain": 415
     },
     {
-      "name": "deepseek-ai/3FS",
-      "daily_gain": 396
+      "name": "fastrepl/anarlog",
+      "daily_gain": 793
     },
     {
-      "name": "ZhuLinsen/daily_stock_analysis",
-      "daily_gain": 137
+      "name": "earendil-works/pi",
+      "daily_gain": 310
     },
     {
-      "name": "MengTo/Skills",
-      "daily_gain": 505
+      "name": "Jakubantalik/transitions.dev",
+      "daily_gain": 110
+    },
+    {
+      "name": "vitejs/vite",
+      "daily_gain": 32
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "daily_gain": 1926
+    },
+    {
+      "name": "hacksider/Deep-Live-Cam",
+      "daily_gain": 412
     }
   ]
 }
