@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:54:01.766349Z",
+  "updated_at": "2026-12-23T10:52:27.125227Z",
   "projects": [
     {
       "name": "NVIDIA/NOCA",
@@ -12,10 +12,6 @@
     {
       "name": "deepseek-ai/3FS",
       "daily_gain": 568
-    },
-    {
-      "name": "kalil0321/reverse-api-engineer",
-      "daily_gain": 324
     },
     {
       "name": "google/skills",
