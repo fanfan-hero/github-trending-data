@@ -1,97 +1,77 @@
 {
-  "updated_at": "2026-12-24T10:54:11.534626Z",
+  "updated_at": "2026-12-24T16:52:07.964385Z",
   "projects": [
     {
-      "name": "mlflow/mlflow",
-      "daily_gain": 14
-    },
-    {
-      "name": "pydantic/pydantic",
-      "daily_gain": 34
-    },
-    {
-      "name": "apache/kafka",
-      "daily_gain": 17
-    },
-    {
-      "name": "solidjs/solid",
-      "daily_gain": 24
-    },
-    {
-      "name": "sveltejs/svelte",
-      "daily_gain": 45
-    },
-    {
-      "name": "golang/go",
-      "daily_gain": 5
-    },
-    {
-      "name": "dmlc/xgboost",
-      "daily_gain": 55
-    },
-    {
-      "name": "vllm-project/vllm",
-      "daily_gain": 139
-    },
-    {
-      "name": "n8n-io/n8n",
-      "daily_gain": 17
-    },
-    {
-      "name": "electron/electron",
-      "daily_gain": 4
-    },
-    {
-      "name": "eslint/eslint",
-      "daily_gain": 649
-    },
-    {
-      "name": "ruvnet/RuView",
-      "daily_gain": 14
-    },
-    {
-      "name": "gohugoio/hugo",
-      "daily_gain": 1249
-    },
-    {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "daily_gain": 7
+      "daily_gain": 1267
     },
     {
-      "name": "mongodb/mongo",
-      "daily_gain": 23
+      "name": "google-gemini/demolab",
+      "daily_gain": 550
     },
     {
-      "name": "keycloak/keycloak",
-      "daily_gain": 851
-    },
-    {
-      "name": "kalil0321/reverse-api-engineer",
-      "daily_gain": 2957
+      "name": "google/skills",
+      "daily_gain": 265
     },
     {
       "name": "NVIDIA/NOCA",
-      "daily_gain": 526
+      "daily_gain": 1654
     },
     {
       "name": "earendil-works/pi",
-      "daily_gain": 34
+      "daily_gain": 424
     },
     {
-      "name": "appwrite/appwrite",
-      "daily_gain": 414
+      "name": "stablyai/orca",
+      "daily_gain": 3015
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "daily_gain": 851
+    },
+    {
+      "name": "f/prompts.chat",
+      "daily_gain": 146
+    },
+    {
+      "name": "hacksider/Deep-Live-Cam",
+      "daily_gain": 447
     },
     {
       "name": "alibaba/open-code-review",
-      "daily_gain": 150
+      "daily_gain": 440
     },
     {
-      "name": "mrdoob/three.js",
-      "daily_gain": 4
+      "name": "BerriAI/litellm",
+      "daily_gain": 80
     },
     {
-      "name": "evanw/esbuild",
-      "daily_gain": 0
+      "name": "fastrepl/anarlog",
+      "daily_gain": 378
+    },
+    {
+      "name": "anthropics/skills",
+      "daily_gain": 417
+    },
+    {
+      "name": "pingdotgg/t3code",
+      "daily_gain": 1050
+    },
+    {
+      "name": "anthropics/sandbox-runtime",
+      "daily_gain": 429
+    },
+    {
+      "name": "pydantic/monty",
+      "daily_gain": 124
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "daily_gain": 360
+    },
+    {
+      "name": "x119/OpenIHU",
+      "daily_gain": 37
     }
   ]
 }
