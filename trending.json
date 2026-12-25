@@ -1,77 +1,65 @@
 {
-  "updated_at": "2026-12-25T02:45:22.228845Z",
+  "updated_at": "2026-12-25T11:03:52.943025Z",
   "projects": [
     {
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "daily_gain": 1251
+      "name": "Thysrael/Horizon",
+      "daily_gain": 361
+    },
+    {
+      "name": "ccch1mneyyy/dsh-Go",
+      "daily_gain": 2386
     },
     {
       "name": "google-gemini/demolab",
       "daily_gain": 560
     },
     {
-      "name": "google/skills",
-      "daily_gain": 267
+      "name": "alibaba/open-code-review",
+      "daily_gain": 444
     },
     {
-      "name": "NVIDIA/NOCA",
-      "daily_gain": 1669
+      "name": "mlflow/mlflow",
+      "daily_gain": 95
     },
     {
-      "name": "earendil-works/pi",
-      "daily_gain": 422
-    },
-    {
-      "name": "stablyai/orca",
-      "daily_gain": 3035
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "daily_gain": 1251
     },
     {
       "name": "kalil0321/reverse-api-engineer",
       "daily_gain": 986
     },
     {
-      "name": "f/prompts.chat",
-      "daily_gain": 127
+      "name": "Gamer92000/echo-dot-assist",
+      "daily_gain": 308
     },
     {
-      "name": "hacksider/Deep-Live-Cam",
-      "daily_gain": 450
-    },
-    {
-      "name": "alibaba/open-code-review",
-      "daily_gain": 444
-    },
-    {
-      "name": "BerriAI/litellm",
-      "daily_gain": 75
-    },
-    {
-      "name": "fastrepl/anarlog",
-      "daily_gain": 373
-    },
-    {
-      "name": "anthropics/skills",
-      "daily_gain": 414
-    },
-    {
-      "name": "pingdotgg/t3code",
-      "daily_gain": 1051
-    },
-    {
-      "name": "anthropics/sandbox-runtime",
-      "daily_gain": 435
+      "name": "ccch1mneyyy/dsh-TUI",
+      "daily_gain": 55
     },
     {
       "name": "pydantic/monty",
       "daily_gain": 118
     },
     {
-      "name": "Thysrael/Horizon",
-      "daily_gain": 361
+      "name": "armanlife/arman-vpn-client",
+      "daily_gain": 396
     },
     {
-      "name": "x119/OpenIHU",
-      "daily_gain": 37
+      "name": "thesysdev/openui",
+      "daily_gain": 301
+    },
+    {
+      "name": "BerriAI/litellm",
+      "daily_gain": 75
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "daily_gain": 127
+    },
+    {
+      "name": "pingdotgg/t3code",
+      "daily_gain": 1051
     }
   ]
 }
