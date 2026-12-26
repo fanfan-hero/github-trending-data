@@ -1,61 +1,65 @@
 {
-  "updated_at": "2026-12-25T16:52:27.929193Z",
+  "updated_at": "2026-12-26T02:37:30.903756Z",
   "projects": [
     {
+      "name": "Thysrael/Horizon",
+      "daily_gain": 950
+    },
+    {
       "name": "ccch1mneyyy/dsh-Go",
-      "daily_gain": 2386
+      "daily_gain": 2375
     },
     {
       "name": "google-gemini/demolab",
-      "daily_gain": 882
+      "daily_gain": 870
     },
     {
       "name": "alibaba/open-code-review",
-      "daily_gain": 455
+      "daily_gain": 469
     },
     {
       "name": "mlflow/mlflow",
-      "daily_gain": 95
+      "daily_gain": 69
     },
     {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "daily_gain": 1963
+      "daily_gain": 1962
     },
     {
       "name": "kalil0321/reverse-api-engineer",
-      "daily_gain": 1522
+      "daily_gain": 1504
     },
     {
       "name": "Gamer92000/echo-dot-assist",
-      "daily_gain": 293
-    },
-    {
-      "name": "ccch1mneyyy/dsh-TUI",
-      "daily_gain": 55
-    },
-    {
-      "name": "pydantic/monty",
       "daily_gain": 281
     },
     {
+      "name": "ccch1mneyyy/dsh-TUI",
+      "daily_gain": 83
+    },
+    {
+      "name": "pydantic/monty",
+      "daily_gain": 294
+    },
+    {
       "name": "armanlife/arman-vpn-client",
-      "daily_gain": 396
+      "daily_gain": 340
     },
     {
       "name": "thesysdev/openui",
-      "daily_gain": 301
+      "daily_gain": 354
     },
     {
       "name": "BerriAI/litellm",
-      "daily_gain": 267
+      "daily_gain": 271
     },
     {
       "name": "0x0funky/agent-sprite-forge",
-      "daily_gain": 127
+      "daily_gain": 142
     },
     {
       "name": "pingdotgg/t3code",
-      "daily_gain": 1283
+      "daily_gain": 1281
     }
   ]
 }
