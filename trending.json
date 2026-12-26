@@ -1,61 +1,61 @@
 {
-  "updated_at": "2026-12-26T10:35:28.726993Z",
+  "updated_at": "2026-12-26T15:55:15.215961Z",
   "projects": [
     {
-      "name": "ccch1mneyyy/dsh-Go",
-      "daily_gain": 2375
-    },
-    {
-      "name": "google-gemini/demolab",
-      "daily_gain": 870
-    },
-    {
-      "name": "alibaba/open-code-review",
-      "daily_gain": 469
-    },
-    {
-      "name": "mlflow/mlflow",
-      "daily_gain": 69
-    },
-    {
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "daily_gain": 1962
-    },
-    {
-      "name": "kalil0321/reverse-api-engineer",
-      "daily_gain": 1504
-    },
-    {
-      "name": "Gamer92000/echo-dot-assist",
-      "daily_gain": 281
-    },
-    {
-      "name": "ccch1mneyyy/dsh-TUI",
-      "daily_gain": 83
-    },
-    {
-      "name": "pydantic/monty",
-      "daily_gain": 294
-    },
-    {
-      "name": "armanlife/arman-vpn-client",
-      "daily_gain": 340
-    },
-    {
-      "name": "thesysdev/openui",
-      "daily_gain": 354
-    },
-    {
-      "name": "BerriAI/litellm",
-      "daily_gain": 271
+      "name": "Thysrael/Horizon",
+      "daily_gain": 1295
     },
     {
       "name": "0x0funky/agent-sprite-forge",
-      "daily_gain": 142
+      "daily_gain": 519
     },
     {
-      "name": "pingdotgg/t3code",
-      "daily_gain": 1281
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "daily_gain": 1280
+    },
+    {
+      "name": "google/or-tools",
+      "daily_gain": 127
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "daily_gain": 1377
+    },
+    {
+      "name": "anthropics/claude-code-action",
+      "daily_gain": 251
+    },
+    {
+      "name": "thesysdev/openui",
+      "daily_gain": 910
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "daily_gain": 437
+    },
+    {
+      "name": "google-gemini/demolab",
+      "daily_gain": 736
+    },
+    {
+      "name": "future-agi/future-agi",
+      "daily_gain": 1180
+    },
+    {
+      "name": "sergebulaev/linkedin-skills",
+      "daily_gain": 33
+    },
+    {
+      "name": "meta/astryx",
+      "daily_gain": 230
+    },
+    {
+      "name": "RxinnotRstar/Rxinns-video-museum",
+      "daily_gain": 1526
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "daily_gain": 51
     }
   ]
 }
