@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:53:40.455914Z",
+  "updated_at": "2026-12-27T10:42:03.250629Z",
   "projects": [
     {
       "name": "Thysrael/Horizon",
@@ -10,56 +10,40 @@
       "daily_gain": 512
     },
     {
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "daily_gain": 1299
-    },
-    {
-      "name": "google/or-tools",
-      "daily_gain": 207
-    },
-    {
-      "name": "kalil0321/reverse-api-engineer",
-      "daily_gain": 1380
-    },
-    {
-      "name": "anthropics/claude-code-action",
-      "daily_gain": 253
-    },
-    {
-      "name": "thesysdev/openui",
-      "daily_gain": 938
-    },
-    {
-      "name": "alibaba/open-code-review",
-      "daily_gain": 433
-    },
-    {
-      "name": "google-gemini/demolab",
-      "daily_gain": 740
-    },
-    {
-      "name": "future-agi/future-agi",
-      "daily_gain": 906
+      "name": "Panniantong/Agent-Reach",
+      "daily_gain": 1925
     },
     {
       "name": "sergebulaev/linkedin-skills",
       "daily_gain": 71
     },
     {
-      "name": "meta/astryx",
-      "daily_gain": 183
-    },
-    {
-      "name": "RxinnotRstar/Rxinns-video-museum",
-      "daily_gain": 930
+      "name": "google/or-tools",
+      "daily_gain": 207
     },
     {
       "name": "opendatalab/MinerU",
       "daily_gain": 71
     },
     {
-      "name": "agegr/pi-web",
-      "daily_gain": 157
+      "name": "google-gemini/demolab",
+      "daily_gain": 740
+    },
+    {
+      "name": "openai/whisper",
+      "daily_gain": 148
+    },
+    {
+      "name": "HeyPuter/everything",
+      "daily_gain": 1465
+    },
+    {
+      "name": "lusor-ai/lusor",
+      "daily_gain": 46
+    },
+    {
+      "name": "NVIDIA/warp",
+      "daily_gain": 208
     }
   ]
 }
