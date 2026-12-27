@@ -1,61 +1,65 @@
 {
-  "updated_at": "2026-12-26T15:55:15.215961Z",
+  "updated_at": "2026-12-27T01:53:40.455914Z",
   "projects": [
     {
       "name": "Thysrael/Horizon",
-      "daily_gain": 1295
+      "daily_gain": 1276
     },
     {
       "name": "0x0funky/agent-sprite-forge",
-      "daily_gain": 519
+      "daily_gain": 512
     },
     {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "daily_gain": 1280
+      "daily_gain": 1299
     },
     {
       "name": "google/or-tools",
-      "daily_gain": 127
+      "daily_gain": 207
     },
     {
       "name": "kalil0321/reverse-api-engineer",
-      "daily_gain": 1377
+      "daily_gain": 1380
     },
     {
       "name": "anthropics/claude-code-action",
-      "daily_gain": 251
+      "daily_gain": 253
     },
     {
       "name": "thesysdev/openui",
-      "daily_gain": 910
+      "daily_gain": 938
     },
     {
       "name": "alibaba/open-code-review",
-      "daily_gain": 437
+      "daily_gain": 433
     },
     {
       "name": "google-gemini/demolab",
-      "daily_gain": 736
+      "daily_gain": 740
     },
     {
       "name": "future-agi/future-agi",
-      "daily_gain": 1180
+      "daily_gain": 906
     },
     {
       "name": "sergebulaev/linkedin-skills",
-      "daily_gain": 33
+      "daily_gain": 71
     },
     {
       "name": "meta/astryx",
-      "daily_gain": 230
+      "daily_gain": 183
     },
     {
       "name": "RxinnotRstar/Rxinns-video-museum",
-      "daily_gain": 1526
+      "daily_gain": 930
     },
     {
       "name": "opendatalab/MinerU",
-      "daily_gain": 51
+      "daily_gain": 71
+    },
+    {
+      "name": "agegr/pi-web",
+      "daily_gain": 157
     }
   ]
 }
