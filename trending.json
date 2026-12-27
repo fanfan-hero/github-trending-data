@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-27T10:42:03.250629Z",
+  "updated_at": "2026-12-27T16:39:32.826170Z",
   "projects": [
     {
       "name": "Thysrael/Horizon",
-      "daily_gain": 1276
+      "daily_gain": 1578
     },
     {
       "name": "0x0funky/agent-sprite-forge",
-      "daily_gain": 512
+      "daily_gain": 770
     },
     {
       "name": "Panniantong/Agent-Reach",
@@ -15,23 +15,23 @@
     },
     {
       "name": "sergebulaev/linkedin-skills",
-      "daily_gain": 71
+      "daily_gain": 679
     },
     {
       "name": "google/or-tools",
-      "daily_gain": 207
+      "daily_gain": 645
     },
     {
       "name": "opendatalab/MinerU",
-      "daily_gain": 71
+      "daily_gain": 962
     },
     {
       "name": "google-gemini/demolab",
-      "daily_gain": 740
+      "daily_gain": 505
     },
     {
       "name": "openai/whisper",
-      "daily_gain": 148
+      "daily_gain": 249
     },
     {
       "name": "HeyPuter/everything",
