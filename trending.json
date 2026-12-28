@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:24:21.352563Z",
+  "updated_at": "2026-12-28T20:21:36.932568Z",
   "projects": [
     {
       "name": "0x0funky/agent-sprite-forge",
@@ -11,7 +11,7 @@
     },
     {
       "name": "thisnick/agent-wechat",
-      "daily_gain": 1183
+      "daily_gain": 873
     },
     {
       "name": "BitterSecurity/Decepticon",
@@ -28,6 +28,10 @@
     {
       "name": "google/or-tools",
       "daily_gain": 604
+    },
+    {
+      "name": "yushui2022/Moltskin-Browser",
+      "daily_gain": 532
     },
     {
       "name": "Panniantong/Agent-Reach",
