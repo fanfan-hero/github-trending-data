@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:14:59.069769Z",
+  "updated_at": "2026-12-30T17:19:19.592997Z",
   "projects": [
     {
       "name": "cursor/plugins",
@@ -7,31 +7,31 @@
     },
     {
       "name": "0x0funky/agent-sprite-forge",
-      "daily_gain": 2086
+      "daily_gain": 2252
     },
     {
       "name": "mattpocock/skills",
-      "daily_gain": 1134
+      "daily_gain": 1703
     },
     {
       "name": "OpenBMB/VoxCPM",
-      "daily_gain": 864
+      "daily_gain": 487
     },
     {
       "name": "pbakaus/impeccable",
-      "daily_gain": 561
+      "daily_gain": 1077
     },
     {
       "name": "BitterSecurity/Decepticon",
-      "daily_gain": 2508
+      "daily_gain": 2028
     },
     {
       "name": "infiniflow/ragflow",
-      "daily_gain": 280
+      "daily_gain": 626
     },
     {
       "name": "thisnick/agent-wechat",
-      "daily_gain": 1877
+      "daily_gain": 978
     },
     {
       "name": "coreyhaines31/marketingskills",
@@ -39,7 +39,7 @@
     },
     {
       "name": "opendatalab/MinerU",
-      "daily_gain": 1025
+      "daily_gain": 487
     },
     {
       "name": "firecrawl/firecrawl",
@@ -51,15 +51,15 @@
     },
     {
       "name": "physicsdolphin/nv-uefi-unlocker",
-      "daily_gain": 541
+      "daily_gain": 1217
     },
     {
       "name": "yushui2022/Moltskin-Browser",
-      "daily_gain": 480
+      "daily_gain": 600
     },
     {
       "name": "NousResearch/hermes-agent",
-      "daily_gain": 390
+      "daily_gain": 779
     },
     {
       "name": "togg53192-cmd/jailbreaks",
