@@ -1,49 +1,49 @@
 {
-  "updated_at": "2026-12-29T17:33:58.084775Z",
+  "updated_at": "2026-12-30T02:59:03.802730Z",
   "projects": [
     {
       "name": "0x0funky/agent-sprite-forge",
-      "daily_gain": 2028
+      "daily_gain": 2086
     },
     {
       "name": "BitterSecurity/Decepticon",
-      "daily_gain": 2514
+      "daily_gain": 2508
     },
     {
       "name": "Thysrael/Horizon",
-      "daily_gain": 1223
+      "daily_gain": 1197
     },
     {
       "name": "thisnick/agent-wechat",
-      "daily_gain": 1875
+      "daily_gain": 1877
     },
     {
       "name": "shinyobjectz/raea",
-      "daily_gain": 222
+      "daily_gain": 295
     },
     {
       "name": "infiniflow/ragflow",
-      "daily_gain": 273
+      "daily_gain": 280
     },
     {
       "name": "Panniantong/Agent-Reach",
-      "daily_gain": 1682
+      "daily_gain": 1676
     },
     {
       "name": "mattpocock/skills",
-      "daily_gain": 1073
+      "daily_gain": 1134
     },
     {
       "name": "pbakaus/impeccable",
-      "daily_gain": 528
+      "daily_gain": 561
     },
     {
       "name": "HeyPuter/everything",
-      "daily_gain": 865
+      "daily_gain": 692
     },
     {
       "name": "NousResearch/hermes-agent",
-      "daily_gain": 365
+      "daily_gain": 390
     }
   ]
 }
