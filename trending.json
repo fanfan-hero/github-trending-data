@@ -1,49 +1,49 @@
 {
-  "updated_at": "2026-12-31T17:31:29.840953Z",
+  "updated_at": "2027-01-01T03:13:01.706514Z",
   "projects": [
     {
       "name": "0x0funky/agent-sprite-forge",
-      "daily_gain": 1251
+      "daily_gain": 1260
     },
     {
       "name": "mattpocock/skills",
-      "daily_gain": 1482
+      "daily_gain": 1489
     },
     {
       "name": "KeygraphHQ/shannon",
-      "daily_gain": 178
+      "daily_gain": 207
     },
     {
       "name": "opendatalab/MinerU",
-      "daily_gain": 971
+      "daily_gain": 968
     },
     {
       "name": "soxoj/maigret",
-      "daily_gain": 134
+      "daily_gain": 152
     },
     {
       "name": "firecrawl/firecrawl",
-      "daily_gain": 1192
+      "daily_gain": 1189
     },
     {
       "name": "shinyobjectz/raea",
-      "daily_gain": 430
+      "daily_gain": 318
     },
     {
       "name": "hatchet-dev/hatchet",
-      "daily_gain": 22
+      "daily_gain": 35
     },
     {
       "name": "bytedance/deer-flow",
-      "daily_gain": 403
+      "daily_gain": 376
     },
     {
       "name": "physicsdolphin/nv-uefi-unlocker",
-      "daily_gain": 1777
+      "daily_gain": 1774
     },
     {
       "name": "OpenBMB/MiniCPM-o",
-      "daily_gain": 208
+      "daily_gain": 213
     }
   ]
 }
