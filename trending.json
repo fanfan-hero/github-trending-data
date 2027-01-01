@@ -1,49 +1,65 @@
 {
-  "updated_at": "2027-01-01T03:13:01.706514Z",
+  "updated_at": "2027-01-01T11:49:09.310661Z",
   "projects": [
     {
-      "name": "0x0funky/agent-sprite-forge",
-      "daily_gain": 1260
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "daily_gain": 1568
     },
     {
       "name": "mattpocock/skills",
-      "daily_gain": 1489
-    },
-    {
-      "name": "KeygraphHQ/shannon",
-      "daily_gain": 207
-    },
-    {
-      "name": "opendatalab/MinerU",
-      "daily_gain": 968
-    },
-    {
-      "name": "soxoj/maigret",
-      "daily_gain": 152
+      "daily_gain": 1052
     },
     {
       "name": "firecrawl/firecrawl",
-      "daily_gain": 1189
+      "daily_gain": 912
     },
     {
-      "name": "shinyobjectz/raea",
-      "daily_gain": 318
+      "name": "t8y2/motty",
+      "daily_gain": 271
     },
     {
-      "name": "hatchet-dev/hatchet",
-      "daily_gain": 35
-    },
-    {
-      "name": "bytedance/deer-flow",
-      "daily_gain": 376
-    },
-    {
-      "name": "physicsdolphin/nv-uefi-unlocker",
-      "daily_gain": 1774
+      "name": "AlexsJones/llmfit",
+      "daily_gain": 37
     },
     {
       "name": "OpenBMB/MiniCPM-o",
-      "daily_gain": 213
+      "daily_gain": 365
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "daily_gain": 450
+    },
+    {
+      "name": "soxoj/maigret",
+      "daily_gain": 683
+    },
+    {
+      "name": "google/osv-scanner",
+      "daily_gain": 358
+    },
+    {
+      "name": "LadybirdBrowser/ladybird",
+      "daily_gain": 303
+    },
+    {
+      "name": "unslothai/unsloth",
+      "daily_gain": 336
+    },
+    {
+      "name": "huggingface/speech-to-speech",
+      "daily_gain": 258
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "daily_gain": 313
+    },
+    {
+      "name": "NVIDIA/SkillEvaluator",
+      "daily_gain": 153
+    },
+    {
+      "name": "DavidHDev/react-bits",
+      "daily_gain": 374
     }
   ]
 }
