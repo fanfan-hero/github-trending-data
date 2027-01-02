@@ -1,65 +1,65 @@
 {
-  "updated_at": "2027-01-01T17:45:38.251886Z",
+  "updated_at": "2027-01-02T02:54:40.870536Z",
   "projects": [
     {
       "name": "physicsdolphin/nv-uefi-unlocker",
-      "daily_gain": 1568
+      "daily_gain": 1564
     },
     {
       "name": "mattpocock/skills",
-      "daily_gain": 1052
+      "daily_gain": 1051
     },
     {
       "name": "firecrawl/firecrawl",
-      "daily_gain": 912
+      "daily_gain": 909
     },
     {
       "name": "t8y2/motty",
-      "daily_gain": 160
+      "daily_gain": 124
     },
     {
       "name": "AlexsJones/llmfit",
-      "daily_gain": 37
+      "daily_gain": 45
     },
     {
       "name": "OpenBMB/MiniCPM-o",
-      "daily_gain": 365
+      "daily_gain": 362
     },
     {
       "name": "KeygraphHQ/shannon",
-      "daily_gain": 450
+      "daily_gain": 444
     },
     {
       "name": "soxoj/maigret",
-      "daily_gain": 683
+      "daily_gain": 684
     },
     {
       "name": "google/osv-scanner",
-      "daily_gain": 160
+      "daily_gain": 144
     },
     {
       "name": "LadybirdBrowser/ladybird",
-      "daily_gain": 168
+      "daily_gain": 161
     },
     {
       "name": "unslothai/unsloth",
-      "daily_gain": 244
+      "daily_gain": 200
     },
     {
       "name": "huggingface/speech-to-speech",
-      "daily_gain": 225
+      "daily_gain": 195
     },
     {
       "name": "hatchet-dev/hatchet",
-      "daily_gain": 313
+      "daily_gain": 309
     },
     {
       "name": "NVIDIA/SkillEvaluator",
-      "daily_gain": 153
+      "daily_gain": 177
     },
     {
       "name": "DavidHDev/react-bits",
-      "daily_gain": 374
+      "daily_gain": 397
     }
   ]
 }
