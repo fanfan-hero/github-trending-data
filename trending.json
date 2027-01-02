@@ -1,65 +1,65 @@
 {
-  "updated_at": "2027-01-02T10:48:16.432846Z",
+  "updated_at": "2027-01-02T16:38:03.704503Z",
   "projects": [
     {
       "name": "physicsdolphin/nv-uefi-unlocker",
-      "daily_gain": 1564
-    },
-    {
-      "name": "mattpocock/skills",
-      "daily_gain": 1051
-    },
-    {
-      "name": "firecrawl/firecrawl",
-      "daily_gain": 909
-    },
-    {
-      "name": "t8y2/motty",
-      "daily_gain": 124
-    },
-    {
-      "name": "AlexsJones/llmfit",
-      "daily_gain": 45
-    },
-    {
-      "name": "OpenBMB/MiniCPM-o",
-      "daily_gain": 362
-    },
-    {
-      "name": "KeygraphHQ/shannon",
-      "daily_gain": 444
+      "daily_gain": 1978
     },
     {
       "name": "soxoj/maigret",
-      "daily_gain": 684
-    },
-    {
-      "name": "google/osv-scanner",
-      "daily_gain": 144
-    },
-    {
-      "name": "LadybirdBrowser/ladybird",
-      "daily_gain": 161
-    },
-    {
-      "name": "unslothai/unsloth",
-      "daily_gain": 200
-    },
-    {
-      "name": "huggingface/speech-to-speech",
-      "daily_gain": 195
-    },
-    {
-      "name": "hatchet-dev/hatchet",
-      "daily_gain": 309
+      "daily_gain": 832
     },
     {
       "name": "NVIDIA/SkillEvaluator",
-      "daily_gain": 177
+      "daily_gain": 783
     },
     {
-      "name": "DavidHDev/react-bits",
-      "daily_gain": 397
+      "name": "firecrawl/firecrawl",
+      "daily_gain": 1120
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "daily_gain": 403
+    },
+    {
+      "name": "mattpocock/skills",
+      "daily_gain": 1518
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "daily_gain": 616
+    },
+    {
+      "name": "LadybirdBrowser/ladybird",
+      "daily_gain": 399
+    },
+    {
+      "name": "AlexsJones/llmfit",
+      "daily_gain": 385
+    },
+    {
+      "name": "anefzaoui/misterdownloadmanager",
+      "daily_gain": 383
+    },
+    {
+      "name": "storytold/craft-anything",
+      "daily_gain": 848
+    },
+    {
+      "name": "stanfordnlp/dspy",
+      "daily_gain": 364
+    },
+    {
+      "name": "monicahq/monica",
+      "daily_gain": 149
+    },
+    {
+      "name": "t8y2/motty",
+      "daily_gain": 644
+    },
+    {
+      "name": "unslothai/unsloth",
+      "daily_gain": 454
     }
   ]
 }
